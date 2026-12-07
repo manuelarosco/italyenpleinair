@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    }
+
+@font-face {
+    font-family: "TheSeasons";
+    src: url("../fonts/The-Seasons.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color:rgb(255, 255, 255);
+    font-family: "TheSeasons", sans-serif;
+    max-width: 100%;
+    overflow-x: hidden;  
+}
+
+.navbar-brand img { 
+    width: 100px;
+    height: auto;
+    display: block;
+    }
+
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    font-size: clamp(1.25rem, 1.5625vw, 1.5625rem);
+    white-space: nowrap;
+    color:black;
+}
+
+.nav-link:hover {   
+    font-weight: 500; 
+    color: rgb(35, 97, 118);
+   
+}
+
+.navbar-toggler {
+    border: none;
+    background-color: transparent;
+    color: black;
+
+}
+
+.btn {
+    font-family: "TheSeasons", sans-serif;
+    font-size: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 0px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgb(178, 194, 197);
+    color: black;
+    color: white;
+}
+
+#home {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background-image: url("../images/palette.JPG");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+/* Contenitore del video */
+.video-container {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+.video-container.visible {
+    opacity: 1;
+}
+
+/* Video */
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+/* Patina SOLO sul video */
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.049);
+}
+
+/* Testi sopra tutto */
+#home .container {
+    position: relative;
+    z-index: 1;
+}
+
+#home h1.display-1 {
+    font-size: clamp(4rem, 7vw, 7rem);
+    font-weight: 500;
+    text-align: left;
+}
+
+#home h4 {
+    text-shadow: 1px 1.5px 1px rgba(82, 82, 82, 0.788);
+}
+
+/*FOOTER*/
+footer {
+    padding-top: 50px;
+    }
+
+.footer-top {
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(48, 7, 7, 0.1);
+}
+
+.footer-bottom {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-brand img { 
+    width: 100px;
+    height: auto;
+    display: block;
+    }
+
+footer li,
+footer p {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+footer p {
+    white-space: nowrap;
+}
+
+footer a {
+    color: rgb(1, 1, 1);
+    text-decoration: none;
+}
+
+.brand-footer {
+    font-family: "TheSeasons", sans-serif;
+    color: rgb(1, 1, 1);
+    text-decoration: none;
+  }
+
+footer h5 {
+    font-weight: 600;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+       
+}
+
+footer .line {
+    width: 40px;
+    height: 4px;
+    background-color: var(--c-brand);
+    
+}
