@@ -111,6 +111,10 @@ body {
     text-align: left;
 }
 
+.a-capo {
+    display: block;
+    }
+
 #home h4 {
     text-shadow: 1px 1.5px 1px rgba(82, 82, 82, 0.788);
 }
