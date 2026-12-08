@@ -18,6 +18,8 @@ body {
     overflow-x: hidden;  
 }
 
+/* Header navbar */
+
 .navbar-brand img { 
     width: 100px;
     height: auto;
@@ -37,6 +39,8 @@ body {
     color: rgb(35, 97, 118);
    
 }
+
+/* Hamburger menu */
 
 .navbar-toggler {
     border: none;
@@ -59,6 +63,8 @@ body {
     color: white;
 }
 
+/* Home */
+
 #home {
     position: relative;
     min-height: 100vh;
@@ -70,36 +76,8 @@ body {
     background-repeat: no-repeat;
 }
 
+/* Home text */
 
-/* Contenitore del video */
-.video-container {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    opacity: 0;
-    transition: opacity 1.5s ease;
-}
-
-.video-container.visible {
-    opacity: 1;
-}
-
-/* Video */
-.video-container video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    
-}
-
-/* Patina SOLO sul video */
-.video-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(255, 255, 255, 0.049);
-}
-
-/* Testi sopra tutto */
 #home .container {
     position: relative;
     z-index: 1;
@@ -113,13 +91,37 @@ body {
 
 .a-capo {
     display: block;
-    }
-
-#home h4 {
-    text-shadow: 1px 1.5px 1px rgba(82, 82, 82, 0.788);
 }
 
-/*FOOTER*/
+/* Video */
+
+.video-container {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+.video-container.visible {
+    opacity: 1;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.049);
+}
+
+/* Footer */
+
 footer {
     padding-top: 50px;
     }
@@ -134,11 +136,19 @@ footer {
     padding-bottom: 40px;
 }
 
+/* Footer content */
+
 .footer-brand img { 
     width: 100px;
     height: auto;
     display: block;
     }
+
+.brand-footer {
+    font-family: "TheSeasons", sans-serif;
+    color: rgb(1, 1, 1);
+    text-decoration: none;
+  }
 
 footer li,
 footer p {
@@ -155,12 +165,6 @@ footer a {
     text-decoration: none;
 }
 
-.brand-footer {
-    font-family: "TheSeasons", sans-serif;
-    color: rgb(1, 1, 1);
-    text-decoration: none;
-  }
-
 footer h5 {
     font-weight: 600;
 }
@@ -168,12 +172,9 @@ footer h5 {
 footer ul {
     list-style: none;
     padding: 0;
-       
 }
 
 footer .line {
     width: 40px;
     height: 4px;
-    background-color: var(--c-brand);
-    
 }
