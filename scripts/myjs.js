@@ -27,8 +27,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const membership = document.getElementById("membership");
     const participantFields = document.getElementById("participant-fields");
+    const message = document.querySelector(".further-details");
 
-    membership.addEventListener("change", function () {
+    membership.addEventListener ("change", function () {
 
         const fields = participantFields.querySelectorAll("input, select");
 
@@ -38,13 +39,24 @@ document.addEventListener("DOMContentLoaded", function () {
                 field.disabled = true;
             });
 
-        } else {
+            message.style.display = "none";
+
+
+        } else if (membership.value === "participant") {
 
             fields.forEach(function(field) {
                 field.disabled = false;
             });
 
+            message.style.display = "block";
+
+        } else {
+            
+            message.style.display = "none";
+
         }
+
+        
 
     });
 
