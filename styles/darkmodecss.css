@@ -1,0 +1,110 @@
+/* Dark Mode */
+
+/* Body */
+
+body.dark-mode {
+    background-color: #15353a;
+    color: #f5f5f7;
+}
+
+/* Navbar */
+
+body.dark-mode .navbar {
+    background-color: #15353a !important;
+}
+
+body.dark-mode .navbar .nav-link {
+    color: #f5f5f7;
+}
+
+body.dark-mode .navbar .nav-link:hover {
+    color: rgb(166, 164, 164);
+}
+
+body.dark-mode .navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Titles and paragraphs */
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h5,
+body.dark-mode p,
+body.dark-mode .text-black {
+    color: #f5f5f7 !important;
+}
+
+/* Connect with Us form */
+
+body.dark-mode .form-label,
+body.dark-mode .form-check-label {
+    color: #f5f5f7;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #15353a;
+    color: #f5f5f7;
+    border-color: #a29e9e;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #aaa;
+}
+
+/* Navbar Button */
+
+body.dark-mode .btn {
+    background-color: #15353a;
+    color: #f5f5f7;
+    border-color: #555;
+}
+
+body.dark-mode .btn:hover {
+
+    color: rgb(166, 164, 164);
+}
+
+/* Discover buttons */
+
+body.dark-mode #discover .btn {
+ background-color: rgb(255, 255, 255);
+ border: 1px solid rgb(255, 255, 255);
+ color: rgb(0, 0, 0);
+}
+
+body.dark-mode #discover .btn:hover {
+  background-color: #15353a;
+  border: 1px solid #15353a;
+  color: rgb(255, 255, 255);
+}
+
+/* Connect with Us Sign In button */
+
+body.dark-mode #connectwithus .btn {
+    background-color: #15353a;
+    color: #f5f5f7;
+    border-color: #555;
+}
+
+body.dark-mode #connectwithus .btn:hover {
+    background-color: #54757a;
+    border-color: #54757a;
+    color: white;
+}
+
+/* Footer */
+
+body.dark-mode footer {
+    background-color: #15353a !important;
+}
+
+body.dark-mode footer a {
+    color: #f5f5f7;
+}
+
+body.dark-mode .social-icons svg {
+    fill: #f5f5f7;
+}
+
