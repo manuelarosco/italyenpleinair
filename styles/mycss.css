@@ -15,14 +15,14 @@
 
 @font-face {
   font-family: "SeasonSans";
-  src: url("../fonts/SeasonSans-TRIAL-Regular.otf") format("truetype");
+  src: url("../fonts/SeasonSans-TRIAL-Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: "SeasonMix";
-  src: url("../fonts/SeasonMix-TRIAL-Regular.otf") format("truetype");
+  src: url("../fonts/SeasonMix-TRIAL-Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
