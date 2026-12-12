@@ -13,6 +13,20 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "SeasonSans";
+  src: url("../fonts/SeasonSans-TRIAL-Regular.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SeasonMix";
+  src: url("../fonts/SeasonMix-TRIAL-Regular.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
   background-color: rgb(255, 255, 255);
   font-family: "TheSeasons", sans-serif;
@@ -138,8 +152,7 @@ body {
 
 #whoweare p {
   text-align: right;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "SeasonSans", sans-serif;
   font-size: clamp(1rem, 1.25vw, 1.25rem);
 }
 
@@ -171,8 +184,7 @@ body {
 }
 
 #discover p {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "SeasonSans", sans-serif;
   font-size: clamp(1rem, 1.25vw, 1.25rem);
 }
 
@@ -193,6 +205,33 @@ body {
   color: rgb(0, 0, 0);
 }
 
+
+#theseasons h1
+{
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 500;
+}
+
+#theseasons h3 {
+  font-family: "SeasonSans", sans-serif;
+    font-size: clamp(.9rem, 2vw, 2rem);
+
+
+}
+
+#thecities h1
+{
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 500;
+}
+
+#thecities h3 {
+  font-family: "SeasonSans", sans-serif;
+    font-size: clamp(.9rem, 2vw, 2rem);
+
+
+}
+
 /* Connect with Us */
 
 #connectwithus h1 {
@@ -203,8 +242,7 @@ body {
 
 #connectwithus p {
   text-align: left;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family:"SeasonSans", sans-serif;
   font-size: clamp(1rem, 1.25vw, 1.25rem);
 }
 
@@ -233,8 +271,7 @@ body {
 .form-control,
 .text,
 .form-select {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "SeasonSans", sans-serif;
 }
 
 /* Footer */
@@ -263,8 +300,7 @@ footer {
 
 footer li,
 footer p {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "SeasonSans", sans-serif;
 }
 
 footer p {
