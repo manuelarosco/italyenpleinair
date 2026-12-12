@@ -1,63 +1,81 @@
+// Main JavaScript 
 
-    document.addEventListener("DOMContentLoaded", function () {
-    const home = document.getElementById("home");
-    const video = document.getElementById("home-video");
-    const container = document.querySelector(".video-container");
+// Wait until the HTML document has been completely loaded
+document.addEventListener("DOMContentLoaded", function() {
 
-    // Desktop: play video on hover
-    home.addEventListener("mouseover", function () {
-        container.classList.add("visible");
-        video.play();
-    });
+	// Select the homepage section, the background video and its container
+	const home = document.getElementById("home");
+	const video = document.getElementById("home-video");
+	const container = document.querySelector(".video-container");
 
-    home.addEventListener("mouseout", function () {
-        container.classList.remove("visible");
-        video.pause();
-    });
+	// Desktop: show and play the video when the mouse enters the home section
+	home.addEventListener("mouseenter", function() {
 
-    // Smartphone and tablet: play video on click
-    home.addEventListener("onclick", function () {
-        container.classList.add("visible");
-        video.play();
-    });
-    });
+		// Add the "visible" class to display the video
+		container.classList.add("visible");
+		// Start playing the video
+		video.play();
+	});
 
+	// Desktop: hide and pause the video when the mouse leaves the home section
+	home.addEventListener("mouseleave", function() {
+		// Remove the "visible" class to hide the video
+		container.classList.remove("visible");
 
-document.addEventListener("DOMContentLoaded", function () {
+		// Pause the video
+		video.pause();
+	});
 
-    const membership = document.getElementById("membership");
-    const participantFields = document.getElementById("participant-fields");
-    const message = document.querySelector(".further-details");
+	// Mobile and tablet: show and play the video when the user clicks or taps the home section
+	home.addEventListener("click", function() {
 
-    membership.addEventListener ("change", function () {
+		// Add the "visible" class to display the video
+		container.classList.add("visible");
 
-        const fields = participantFields.querySelectorAll("input, select");
-
-        if (membership.value === "newsletter") {
-
-            fields.forEach(function(field) {
-                field.disabled = true;
-            });
-
-            message.style.display = "none";
+		// Start playing the video
+		video.play();
+	});
+});
 
 
-        } else if (membership.value === "participant") {
+document.addEventListener("DOMContentLoaded", function() {
 
-            fields.forEach(function(field) {
-                field.disabled = false;
-            });
 
-            message.style.display = "block";
+	// Select the membership dropdown menu, the participant fields and the additional information message
+	const membership = document.getElementById("membership");
+	const participantFields = document.getElementById("participant-fields");
+	const message = document.querySelector(".further-details");
 
-        } else {
-            
-            message.style.display = "none";
+	// Listen for changes in the membership dropdown menu
+	membership.addEventListener("change", function() {
 
-        }
+		// Select all input and select elements inside the participant fields section
+		const fields = participantFields.querySelectorAll("input, select");
 
-        
 
-    });
+		// If the user selects the Newsletter option
+		if (membership.value === "newsletter") {
+
+			// Disable all participant membership fields
+			fields.forEach(function(field) {
+				field.disabled = true;
+			});
+			// Hide the additional membership information
+			message.style.display = "none";
+
+			// If the user selects the Participant Membership option
+		} else if (membership.value === "participant") {
+
+			// Enable all participant membership fields
+			fields.forEach(function(field) {
+				field.disabled = false;
+			});
+			// Display the additional membership information
+			message.style.display = "block";
+
+		}
+
+
+	});
 
 });
