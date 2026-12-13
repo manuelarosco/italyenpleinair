@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="pandoc">
+  <title>README</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reset.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reveal.css">
+  <style>
+    .reveal .sourceCode {  /* see #7635 */
+      overflow: visible;
+    }
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/theme/moon.css" id="theme">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+
+<section>
+<section id="iepa--italy-en-plein-air" class="title-slide slide level1">
+<h1>IEPA — Italy <em>En Plein Air</em></h1>
+
+</section>
+<section class="slide level2">
+
+<h3 id="web-communication-exam--project--technical-presentation">Web
+Communication Exam — Project &amp; Technical Presentation</h3>
+<p><strong>Author:</strong> Manuela Rosco <strong>Live site:</strong> <a
+href="https://manuelarosco.github.io/italyenpleinair/">IEPA — Italy En
+Plein Air</a></p>
+</section>
+<section id="project-overview" class="slide level2">
+<h2>Project Overview</h2>
+<p>A website for <strong>IEPA</strong>, an imaginary community of
+artists united by their passion for <em>en plein air</em> painting.</p>
+<ul>
+<li><strong>Goal:</strong> Showing IEPA philosophy and artworks, the
+website invites visitors to support the project by becoming a member of
+this community.</li>
+<li>Inspired by Daniela Protopapa, a painter based in Milan.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<div align="center">
+  <img src="pitch-deck/images/group-enpleinair.jpg" alt="Artists painting en plein air" width="55%">
+</div>
+
+</section>
+<section id="visual-identity" class="slide level2">
+<h2>Visual Identity</h2>
+<p>Minimalistic style, inspired by Art Museums websites (<a
+href="https://www.nationalgallery.org.uk/">The National Gallery</a>, <a
+href="https://www.tate.org.uk/visit/tate-britain">Tate</a>).</p>
+<ul>
+<li><strong>Main shades:</strong> Pure white (<code>#ffffff</code>),
+black (<code>#000000</code>) and dark cyan (<code>#15353a</code>) to
+nicely frame writings and artworks;</li>
+<li><strong>Secondary shades:</strong> Deep, muted teal
+(<code>#296a74</code>) and warm gray (<code>#a6a4a4</code>).</li>
+</ul>
+<div align="center">
+  <img src="pitch-deck/images/color-palette.jpeg" alt="IEPA color palette" width="14%">
+</div>
+
+</section>
+<section class="slide level2">
+
+<ul>
+<li><strong>Fonts:</strong> <strong>The Seasons</strong> (logo, titles,
+nav-items, buttons and labels), <strong>Season Sans</strong> for
+everything else.</li>
+</ul>
+</section>
+<section id="website-architecture" class="slide level2">
+<h2>Website Architecture</h2>
+<p>The website is built as a <strong>single-page layout</strong> with
+anchor navigation.</p>
+<ul>
+<li>Continuous section-based navigation;</li>
+<li>Navbar, footer and clear section hierarchy.</li>
+</ul>
+<p><em><p align="center"> Homepage · Who We Are · Discover: The Seasons,
+The Cities · Connect with Us </p></em></p>
+</section>
+<section id="design--responsiveness" class="slide level2">
+<h2>Design &amp; Responsiveness</h2>
+<p>The layout is fully responsive without writing custom media
+queries.</p>
+<ul>
+<li><strong>Bootstrap's Flexbox-based grid:</strong>
+(<code>container</code>,<code>row</code>,<code>col-*</code>) to adapt to
+different screen sizes;</li>
+<li>Used <strong>Bootstrap 5 Flexbox utilities</strong>
+(<code>d-flex</code>,
+<code>align-items-center</code>,<code>justify-content-center</code>,<code>justify-content-between</code>)
+to align and distribute elements.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Desktop Layout
+(<code>&gt; 1024px</code>)</th>
+<th style="text-align: center;">Mobile Layout
+(<code>≤ 768px</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td
+style="text-align: center;"><img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /></td>
+<td
+style="text-align: center;"><img src="pitch-deck/images/mobile-view.jpg" alt="Mobile layout view" width="60%" /></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="javascript-for-user-interactivity" class="slide level2">
+<h2>JavaScript for User Interactivity</h2>
+<ul>
+<li><strong>Light / Dark Theme Toggle:</strong> A navbar button allowing
+users to switch between light and dark themes. The selected preference
+is stored in a cookie for 365 days and persists across visits.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<div align="center">
+  <img src="pitch-deck/images/js-lightanddark.png" alt="JavaScript light-dark theme" width="30%">
+</div>
+
+</section>
+<section class="slide level2">
+
+<ul>
+<li><strong>Interactive Homepage Video:</strong> The homepage background
+image is replaced by a looping video when users hover over the section
+with a mouse or tap it on mobile devices.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<div align="center">
+  <img src="pitch-deck/images/js-homepagevideo.png" alt="JavaScript homepage video" width="55%">
+</div>
+
+</section>
+<section class="slide level2">
+
+<ul>
+<li><strong>Dynamic Membership Form:</strong> Reacts to the user's
+membership selection (Newsletter or Participant Membership), enabling or
+disabling the relevant form fields accordingly.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<div align="center">
+  <img src="pitch-deck/images/js-form.png" alt="JavaScript form" width="55%">
+</div>
+
+</section>
+<section id="call-to-action-design" class="slide level2">
+<h2>Call-to-Action Design</h2>
+<ul>
+<li><strong>Bootstrap Interactive Components:</strong> Used Bootstrap's
+built-in JS components to implement interactive and call-to-action
+features such as:
+<ul>
+<li>Membership confirmation modal (<code>data-bs-toggle="modal"</code>),
+image carousels (<code>carousel slide</code>,<code>data-bs-slide</code>)
+and the responsive collapsible navigation bar
+(<code>data-bs-toggle="collapse"</code>).</li>
+</ul></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ul>
+<li><p><strong>Internal Navigation Links</strong>: Used anchor links to
+navigate to the sub-sections of the <em>Discover</em> section (<em>The
+Seasons</em>, <em>The Cities</em>)</p></li>
+<li><p><strong>Social Media Integration:</strong> Included links to
+IEPA's Instagram, Facebook and YouTube profiles to encourage visitors to
+explore the community's activities and artworks.</p></li>
+</ul>
+</section>
+<section id="future-improvements" class="slide level2">
+<h2>Future Improvements</h2>
+<ul>
+<li><strong>Language</strong>: Italian language version for local
+accessibility;</li>
+<li><strong>Online Art Shop:</strong> A dedicated space to showcase and
+sell artworks produced by IEPA members;</li>
+<li><strong>Interactive Events Calendar:</strong> To allow visitors to
+discover upcoming gatherings, workshops and artistic experiences.</li>
+</ul>
+</section>
+<section id="lessons-learnt" class="slide level2">
+<h2>Lessons Learnt</h2>
+<ul>
+<li><strong>Project File Organisation:</strong> Keeping a well-organised
+repository with clear folder structures and descriptive file names makes
+page building easier and more efficient.</li>
+</ul>
+<div align="center">
+  <img src="pitch-deck/images/repository-structure.png" alt="Repository structure" width="27%">
+</div>
+
+</section>
+<section class="slide level2">
+
+<ul>
+<li><strong>Early Bug Detection:</strong> Identifying layout and styling
+issues early reduces debugging time and avoids major fixes later;</li>
+<li><strong>User-friendly Navigation:</strong> A clear and intuitive
+navigation structure improves users' browsing experience.</li>
+</ul>
+</section>
+<section id="reference-sources--adapted-patterns" class="slide level2">
+<h2>Reference Sources &amp; Adapted Patterns</h2>
+<ul>
+<li><strong>Lectures:</strong> Course examples adapted to IEPA</li>
+<li><strong>Navbar &amp; Footer:</strong> <a
+href="https://www.4tsrl.it/">4T</a> (navbar &amp; footer layouts)</li>
+<li><strong>JS &amp; CSS Dark Mode:</strong> part of the JS and the CSS
+used in <a
+href="https://github.com/ale66/learn-web/tree/main/82-bootstrap">Learn
+Web 82-bootstrap</a> ("seasons-script", "seasonal-styles")</li>
+<li><strong>Carousel &amp; Form:</strong> <a
+href="https://getbootstrap.com/docs/5.3/components/carousel/">Bootstrap
+Carousel</a>, <a
+href="https://getbootstrap.com/docs/5.3/forms/overview/">Bootstrap
+Form</a></li>
+<li><strong>Media &amp; Fonts:</strong> <a
+href="https://icons.getbootstrap.com/">Bootstrap Icons</a>, <a
+href="https://fontsdownload.co/the-seasons-font/">The Seasons Font</a>,
+videos and photos taken by me and Daniela Protopapa</li>
+</ul>
+<p><em>All external patterns were reviewed, tested, and adapted to
+IEPA.</em></p>
+</section>
+<section id="ai-fair-use--active-learning" class="slide level2">
+<h2>AI Fair Use &amp; Active Learning</h2>
+<ul>
+<li><p><strong>AI Role:</strong> Error debugging and proofreading (<a
+href="https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9">Interpreting
+W3C feedback</a>);</p></li>
+<li><p><strong>Authorship:</strong> Design choices, adaptations, and
+final code owned and verified by me.</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h2 align="center">Thank you for your attention!</h2>
+
+</section></section>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/reveal.js@^6/dist/reveal.js"></script>
+
+  <!-- reveal.js plugins -->
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/notes.js"></script>
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/search.js"></script>
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/zoom.js"></script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: false,
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: false,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: true,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'default',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // reveal.js plugins
+        plugins: [
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    </body>
+</html>

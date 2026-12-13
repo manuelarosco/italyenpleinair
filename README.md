@@ -1,4 +1,7 @@
-# IEPA — Italy En Plein Air
+# IEPA — Italy _En Plein Air_
+
+---
+
 ### Web Communication Exam — Project & Technical Presentation
 
 **Author:** Manuela Rosco
@@ -12,6 +15,8 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 - **Goal:** Showing IEPA philosophy and artworks, the website invites visitors to support the project by becoming a member of this community.
 - Inspired by Daniela Protopapa, a painter based in Milan.
 
+---
+
 <div align="center">
   <img src="pitch-deck/images/group-enpleinair.jpg" alt="Artists painting en plein air" width="55%">
 </div>
@@ -24,13 +29,15 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 - **Secondary shades:** Deep, muted teal (`#296a74`) and warm gray (`#a6a4a4`).
   
 <div align="center">
-  <img src="pitch-deck/images/color-palette.jpeg" alt="IEPA color palette" width="55%">
+  <img src="pitch-deck/images/color-palette.jpeg" alt="IEPA color palette" width="14%">
 </div>
+
+---
 
 - **Fonts:** **The Seasons** (logo, titles, nav-items, buttons and labels), **Season Sans** for everything else. 
 
-
 ---
+
 ## Website Architecture
 
 The website is built as a **single-page layout** with anchor navigation.
@@ -51,8 +58,6 @@ The layout is fully responsive without writing custom media queries.
 
 ---
 
-
-
 | Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 768px`) |
 | :---: | :---: |
 | <img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/mobile-view.jpg" alt="Mobile layout view" width="60%" /> |
@@ -64,10 +69,10 @@ The layout is fully responsive without writing custom media queries.
 
 - **Light / Dark Theme Toggle:** A navbar button allowing users to switch between light and dark themes. The selected preference is stored in a cookie for 365 days and persists across visits.
 
-
 ---
+
 <div align="center">
-  <img src="pitch-deck/images/js-lightanddark.png" alt="JavaScript light-dark theme" width="55%">
+  <img src="pitch-deck/images/js-lightanddark.png" alt="JavaScript light-dark theme" width="30%">
 </div>
 
 ---
@@ -75,6 +80,7 @@ The layout is fully responsive without writing custom media queries.
 - **Interactive Homepage Video:** The homepage background image is replaced by a looping video when users hover over the section with a mouse or tap it on mobile devices.
 
 ---
+
 <div align="center">
   <img src="pitch-deck/images/js-homepagevideo.png" alt="JavaScript homepage video" width="55%">
 </div>
@@ -84,6 +90,7 @@ The layout is fully responsive without writing custom media queries.
 - **Dynamic Membership Form:** Reacts to the user's membership selection (Newsletter or Participant Membership), enabling or disabling the relevant form fields accordingly.
 
 ---
+
 <div align="center">
   <img src="pitch-deck/images/js-form.png" alt="JavaScript form" width="55%">
 </div>
@@ -94,6 +101,9 @@ The layout is fully responsive without writing custom media queries.
 
 - **Bootstrap Interactive Components:** Used Bootstrap's built-in JS components to implement interactive and call-to-action features such as:
   - Membership confirmation modal (`data-bs-toggle="modal"`), image carousels (`carousel slide`,`data-bs-slide`) and the responsive collapsible navigation bar (`data-bs-toggle="collapse"`).
+
+---
+
 - **Internal Navigation Links**: Used anchor links to navigate to the sub-sections of the _Discover_ section (_The Seasons_, _The Cities_)
 
 - **Social Media Integration:** Included links to IEPA's Instagram, Facebook and YouTube profiles to encourage visitors to explore the community's activities and artworks.
@@ -113,10 +123,11 @@ The layout is fully responsive without writing custom media queries.
 - **Project File Organisation:** Keeping a well-organised repository with clear folder structures and descriptive file names makes page building easier and more efficient.
 
 <div align="center">
-  <img src="pitch-deck/images/repository-structure.png" alt="Repository structure" width="40%">
+  <img src="pitch-deck/images/repository-structure.png" alt="Repository structure" width="27%">
 </div>
   
 ---  
+
 - **Early Bug Detection:** Identifying layout and styling issues early reduces debugging time and avoids major fixes later;
 - **User-friendly Navigation:** A clear and intuitive navigation structure improves users' browsing experience.
 
