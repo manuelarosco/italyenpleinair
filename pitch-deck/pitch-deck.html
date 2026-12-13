@@ -1,28 +1,26 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="generator" content="pandoc">
-  <title>README</title>
+<html lang="en"><head>
+<script src="pitch-deck_files/libs/clipboard/clipboard.min.js"></script>
+<script src="pitch-deck_files/libs/quarto-html/tabby.min.js"></script>
+<script src="pitch-deck_files/libs/quarto-html/popper.min.js"></script>
+<script src="pitch-deck_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="pitch-deck_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="pitch-deck_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="pitch-deck_files/libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <meta name="author" content="Manuela Rosco">
+  <title>IEPA — Italy En Plein Air</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reset.css">
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reveal.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="pitch-deck_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="pitch-deck_files/libs/revealjs/dist/reveal.css">
   <style>
-    .reveal .sourceCode {  /* see #7635 */
-      overflow: visible;
-    }
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
     span.smallcaps{font-variant: small-caps;}
-    em, em em em, em em em em em {
-      font-style: italic;
-    }
-    em em, em em em em {
-      font-style: normal;
-    }
     div.columns{display: flex; gap: 1.5em;}
     div.column{flex: auto;}
     @media screen {
@@ -30,141 +28,184 @@
     div.column{overflow-x: auto;}
     }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-    /* The extra [class] is a hack that increases specificity enough to
-       override a similar rule in reveal.js */
-    ul.task-list[class]{list-style: none;}
+    ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
-      font-size: inherit;
       width: 0.8em;
-      margin: 0 0.8em 0.2em -1.6em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-    @media print {
-      html {
-        color-scheme: light only;
-      }
-      html, body, pre, code {
-        background-color: transparent;
-      }
-      body, a, a:visited, blockquote {
-        color: black;
-      }
-      pre, code {
-        padding: 0;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }  </style>
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/theme/moon.css" id="theme">
+  </style>
+  <link rel="stylesheet" href="pitch-deck_files/libs/revealjs/dist/theme/quarto-cc8b919cb54a81e0e7637d206f4c56fe.css">
+  <link href="pitch-deck_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="pitch-deck_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="pitch-deck_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="pitch-deck_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
 </head>
-<body>
+<body class="quarto-dark">
   <div class="reveal">
     <div class="slides">
 
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">IEPA — Italy <em>En Plein Air</em></h1>
+  <p class="subtitle">Web Communication Exam — Project &amp; Technical Presentation</p>
 
-<section>
-<section id="iepa--italy-en-plein-air" class="title-slide slide level1">
-<h1>IEPA — Italy <em>En Plein Air</em></h1>
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Manuela Rosco
+</div>
+</div>
+</div>
 
-</section>
-<section class="slide level2">
-
-<h3 id="web-communication-exam--project--technical-presentation">Web
-Communication Exam — Project &amp; Technical Presentation</h3>
-<p><strong>Author:</strong> Manuela Rosco <strong>Live site:</strong> <a
-href="https://manuelarosco.github.io/italyenpleinair/">IEPA — Italy En
-Plein Air</a></p>
 </section>
 <section id="project-overview" class="slide level2">
 <h2>Project Overview</h2>
-<p>A website for <strong>IEPA</strong>, an imaginary community of
-artists united by their passion for <em>en plein air</em> painting.</p>
+<p>A website for <strong>IEPA</strong>, an imaginary community of artists united by their passion for <em>en plein air</em> painting.</p>
 <ul>
-<li><strong>Goal:</strong> Showing IEPA philosophy and artworks, the
-website invites visitors to support the project by becoming a member of
-this community.</li>
+<li><strong>Goal:</strong> Showing IEPA philosophy and artworks, the website invites visitors to support the project by becoming a member of this community.</li>
 <li>Inspired by Daniela Protopapa, a painter based in Milan.</li>
 </ul>
-</section>
-<section class="slide level2">
-
-<div align="center">
-  <img src="pitch-deck/images/group-enpleinair.jpg" alt="Artists painting en plein air" width="55%">
+<div data-align="center">
+<p><img src="images/group-enpleinair.jpg" alt="Artists painting en plein air" width="35%"></p>
 </div>
-
 </section>
 <section id="visual-identity" class="slide level2">
 <h2>Visual Identity</h2>
-<p>Minimalistic style, inspired by Art Museums websites (<a
-href="https://www.nationalgallery.org.uk/">The National Gallery</a>, <a
-href="https://www.tate.org.uk/visit/tate-britain">Tate</a>).</p>
+<p>Minimalistic style, inspired by Art Museums websites (<a href="https://www.nationalgallery.org.uk/">The National Gallery</a>, <a href="https://www.tate.org.uk/visit/tate-britain">Tate</a>).</p>
 <ul>
-<li><strong>Main shades:</strong> Pure white (<code>#ffffff</code>),
-black (<code>#000000</code>) and dark cyan (<code>#15353a</code>) to
-nicely frame writings and artworks;</li>
-<li><strong>Secondary shades:</strong> Deep, muted teal
-(<code>#296a74</code>) and warm gray (<code>#a6a4a4</code>).</li>
+<li><strong>Main shades:</strong> Pure white (<code>#ffffff</code>), black (<code>#000000</code>) and dark cyan (<code>#15353a</code>) to nicely frame writings and artworks;</li>
+<li><strong>Secondary shades:</strong> Deep, muted teal (<code>#296a74</code>) and warm gray (<code>#a6a4a4</code>).</li>
 </ul>
-<div align="center">
-  <img src="pitch-deck/images/color-palette.jpeg" alt="IEPA color palette" width="14%">
+<div data-align="center">
+<p><img src="images/color-palette.jpeg" alt="IEPA color palette" width="21%"></p>
 </div>
-
-</section>
-<section class="slide level2">
-
 <ul>
-<li><strong>Fonts:</strong> <strong>The Seasons</strong> (logo, titles,
-nav-items, buttons and labels), <strong>Season Sans</strong> for
-everything else.</li>
+<li><strong>Fonts:</strong> <strong>The Seasons</strong> (logo, titles, nav-items, buttons and labels), <strong>Season Sans</strong> for everything else.</li>
 </ul>
 </section>
 <section id="website-architecture" class="slide level2">
 <h2>Website Architecture</h2>
-<p>The website is built as a <strong>single-page layout</strong> with
-anchor navigation.</p>
+<p>The website is built as a <strong>single-page layout</strong> with anchor navigation.</p>
 <ul>
 <li>Continuous section-based navigation;</li>
 <li>Navbar, footer and clear section hierarchy.</li>
 </ul>
-<p><em><p align="center"> Homepage · Who We Are · Discover: The Seasons,
-The Cities · Connect with Us </p></em></p>
+<p align="center">
+Homepage · Who We Are · Discover: The Seasons, The Cities · Connect with Us
+</p>
 </section>
-<section id="design--responsiveness" class="slide level2">
+<section id="design-responsiveness" class="slide level2">
 <h2>Design &amp; Responsiveness</h2>
-<p>The layout is fully responsive without writing custom media
-queries.</p>
+<p>The layout is fully responsive without writing custom media queries.</p>
 <ul>
-<li><strong>Bootstrap's Flexbox-based grid:</strong>
-(<code>container</code>,<code>row</code>,<code>col-*</code>) to adapt to
-different screen sizes;</li>
-<li>Used <strong>Bootstrap 5 Flexbox utilities</strong>
-(<code>d-flex</code>,
-<code>align-items-center</code>,<code>justify-content-center</code>,<code>justify-content-between</code>)
-to align and distribute elements.</li>
+<li><strong>Bootstrap’s Flexbox-based grid:</strong> (<code>container</code>,<code>row</code>,<code>col-*</code>) to adapt to different screen sizes;</li>
+<li>Used <strong>Bootstrap 5 Flexbox utilities</strong> (<code>d-flex</code>, <code>align-items-center</code>,<code>justify-content-center</code>,<code>justify-content-between</code>) to align and distribute elements.</li>
 </ul>
 </section>
 <section class="slide level2">
 
-<table>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
-<tr>
-<th style="text-align: center;">Desktop Layout
-(<code>&gt; 1024px</code>)</th>
-<th style="text-align: center;">Mobile Layout
-(<code>≤ 768px</code>)</th>
+<tr class="header">
+<th style="text-align: center;">Desktop Layout (<code>&gt; 1024px</code>)</th>
+<th style="text-align: center;">Mobile Layout (<code>≤ 768px</code>)</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td
-style="text-align: center;"><img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /></td>
-<td
-style="text-align: center;"><img src="pitch-deck/images/mobile-view.jpg" alt="Mobile layout view" width="60%" /></td>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/desktop-view.png" alt="Desktop layout view" width="100%"></td>
+<td style="text-align: center;"><img src="images/mobile-view.jpg" alt="Mobile layout view" width="60%"></td>
 </tr>
 </tbody>
 </table>
@@ -172,167 +213,145 @@ style="text-align: center;"><img src="pitch-deck/images/mobile-view.jpg" alt="Mo
 <section id="javascript-for-user-interactivity" class="slide level2">
 <h2>JavaScript for User Interactivity</h2>
 <ul>
-<li><strong>Light / Dark Theme Toggle:</strong> A navbar button allowing
-users to switch between light and dark themes. The selected preference
-is stored in a cookie for 365 days and persists across visits.</li>
+<li><strong>Light / Dark Theme Toggle:</strong> A navbar button allowing users to switch between light and dark themes. The selected preference is stored in a cookie for 365 days and persists across visits.</li>
 </ul>
 </section>
 <section class="slide level2">
 
-<div align="center">
-  <img src="pitch-deck/images/js-lightanddark.png" alt="JavaScript light-dark theme" width="30%">
+<div data-align="center">
+<p><img src="images/js-lightanddark.png" alt="JavaScript light-dark theme" width="44%"></p>
 </div>
-
 </section>
 <section class="slide level2">
 
 <ul>
-<li><strong>Interactive Homepage Video:</strong> The homepage background
-image is replaced by a looping video when users hover over the section
-with a mouse or tap it on mobile devices.</li>
+<li><strong>Interactive Homepage Video:</strong> The homepage background image is replaced by a looping video when users hover over the section with a mouse or tap it on mobile devices.</li>
 </ul>
-</section>
-<section class="slide level2">
-
-<div align="center">
-  <img src="pitch-deck/images/js-homepagevideo.png" alt="JavaScript homepage video" width="55%">
+<div data-align="center">
+<p><img src="images/js-homepagevideo.png" alt="JavaScript homepage video" width="55%"></p>
 </div>
-
 </section>
 <section class="slide level2">
 
 <ul>
-<li><strong>Dynamic Membership Form:</strong> Reacts to the user's
-membership selection (Newsletter or Participant Membership), enabling or
-disabling the relevant form fields accordingly.</li>
+<li><strong>Dynamic Membership Form:</strong> Reacts to the user’s membership selection (Newsletter or Participant Membership), enabling or disabling the relevant form fields accordingly.</li>
 </ul>
-</section>
-<section class="slide level2">
-
-<div align="center">
-  <img src="pitch-deck/images/js-form.png" alt="JavaScript form" width="55%">
+<div data-align="center">
+<p><img src="images/js-form.png" alt="JavaScript form" width="55%"></p>
 </div>
-
 </section>
 <section id="call-to-action-design" class="slide level2">
 <h2>Call-to-Action Design</h2>
 <ul>
-<li><strong>Bootstrap Interactive Components:</strong> Used Bootstrap's
-built-in JS components to implement interactive and call-to-action
-features such as:
+<li><strong>Bootstrap Interactive Components:</strong> Used Bootstrap’s built-in JS components to implement interactive and call-to-action features such as:
 <ul>
-<li>Membership confirmation modal (<code>data-bs-toggle="modal"</code>),
-image carousels (<code>carousel slide</code>,<code>data-bs-slide</code>)
-and the responsive collapsible navigation bar
-(<code>data-bs-toggle="collapse"</code>).</li>
+<li>Membership confirmation modal (<code>data-bs-toggle="modal"</code>), image carousels (<code>carousel slide</code>,<code>data-bs-slide</code>) and the responsive collapsible navigation bar (<code>data-bs-toggle="collapse"</code>).</li>
 </ul></li>
 </ul>
 </section>
 <section class="slide level2">
 
 <ul>
-<li><p><strong>Internal Navigation Links</strong>: Used anchor links to
-navigate to the sub-sections of the <em>Discover</em> section (<em>The
-Seasons</em>, <em>The Cities</em>)</p></li>
-<li><p><strong>Social Media Integration:</strong> Included links to
-IEPA's Instagram, Facebook and YouTube profiles to encourage visitors to
-explore the community's activities and artworks.</p></li>
+<li><p><strong>Internal Navigation Links</strong>: Used anchor links to navigate to the sub-sections of the <em>Discover</em> section (<em>The Seasons</em>, <em>The Cities</em>).</p></li>
+<li><p><strong>Social Media Integration:</strong> Included links to IEPA’s Instagram, Facebook and YouTube profiles to encourage visitors to explore the community’s activities and artworks.</p></li>
 </ul>
 </section>
 <section id="future-improvements" class="slide level2">
 <h2>Future Improvements</h2>
 <ul>
-<li><strong>Language</strong>: Italian language version for local
-accessibility;</li>
-<li><strong>Online Art Shop:</strong> A dedicated space to showcase and
-sell artworks produced by IEPA members;</li>
-<li><strong>Interactive Events Calendar:</strong> To allow visitors to
-discover upcoming gatherings, workshops and artistic experiences.</li>
+<li><strong>Language</strong>: Italian language version for local accessibility;</li>
+<li><strong>Online Art Shop:</strong> A dedicated space to showcase and sell artworks produced by IEPA members;</li>
+<li><strong>Interactive Events Calendar:</strong> To allow visitors to discover upcoming gatherings, workshops and artistic experiences.</li>
 </ul>
 </section>
 <section id="lessons-learnt" class="slide level2">
 <h2>Lessons Learnt</h2>
 <ul>
-<li><strong>Project File Organisation:</strong> Keeping a well-organised
-repository with clear folder structures and descriptive file names makes
-page building easier and more efficient.</li>
+<li><strong>Project File Organisation:</strong> Keeping a well-organised repository with clear folder structures and descriptive file names makes page building easier and more efficient.</li>
 </ul>
-<div align="center">
-  <img src="pitch-deck/images/repository-structure.png" alt="Repository structure" width="27%">
+<div data-align="center">
+<p><img src="images/repository-structure.png" alt="Repository structure" width="35%"></p>
 </div>
-
 </section>
 <section class="slide level2">
 
 <ul>
-<li><strong>Early Bug Detection:</strong> Identifying layout and styling
-issues early reduces debugging time and avoids major fixes later;</li>
-<li><strong>User-friendly Navigation:</strong> A clear and intuitive
-navigation structure improves users' browsing experience.</li>
+<li><strong>Early Bug Detection:</strong> Identifying layout and styling issues early reduces debugging time and avoids major fixes later;</li>
+<li><strong>User-friendly Navigation:</strong> A clear and intuitive navigation structure improves users’ browsing experience.</li>
 </ul>
 </section>
-<section id="reference-sources--adapted-patterns" class="slide level2">
+<section id="reference-sources-adapted-patterns" class="slide level2">
 <h2>Reference Sources &amp; Adapted Patterns</h2>
 <ul>
 <li><strong>Lectures:</strong> Course examples adapted to IEPA</li>
-<li><strong>Navbar &amp; Footer:</strong> <a
-href="https://www.4tsrl.it/">4T</a> (navbar &amp; footer layouts)</li>
-<li><strong>JS &amp; CSS Dark Mode:</strong> part of the JS and the CSS
-used in <a
-href="https://github.com/ale66/learn-web/tree/main/82-bootstrap">Learn
-Web 82-bootstrap</a> ("seasons-script", "seasonal-styles")</li>
-<li><strong>Carousel &amp; Form:</strong> <a
-href="https://getbootstrap.com/docs/5.3/components/carousel/">Bootstrap
-Carousel</a>, <a
-href="https://getbootstrap.com/docs/5.3/forms/overview/">Bootstrap
-Form</a></li>
-<li><strong>Media &amp; Fonts:</strong> <a
-href="https://icons.getbootstrap.com/">Bootstrap Icons</a>, <a
-href="https://fontsdownload.co/the-seasons-font/">The Seasons Font</a>,
-videos and photos taken by me and Daniela Protopapa</li>
+<li><strong>Navbar &amp; Footer:</strong> <a href="https://www.4tsrl.it/">4T</a> (navbar &amp; footer layouts)</li>
+<li><strong>JS &amp; CSS Dark Mode:</strong> part of the JS and the CSS used in <a href="https://github.com/ale66/learn-web/tree/main/82-bootstrap">Learn Web 82-bootstrap</a> (“seasons-script”, “seasonal-styles”)</li>
+<li><strong>Carousel &amp; Form:</strong> <a href="https://getbootstrap.com/docs/5.3/components/carousel/">Bootstrap Carousel</a>, <a href="https://getbootstrap.com/docs/5.3/forms/overview/">Bootstrap Form</a></li>
+<li><strong>Media &amp; Fonts:</strong> <a href="https://icons.getbootstrap.com/">Bootstrap Icons</a>, <a href="https://fontsdownload.co/the-seasons-font/">The Seasons Font</a>, videos and photos taken by me and Daniela Protopapa</li>
 </ul>
-<p><em>All external patterns were reviewed, tested, and adapted to
-IEPA.</em></p>
+<p><em>All external patterns were reviewed, tested, and adapted to IEPA.</em></p>
 </section>
-<section id="ai-fair-use--active-learning" class="slide level2">
+<section id="ai-fair-use-active-learning" class="slide level2">
 <h2>AI Fair Use &amp; Active Learning</h2>
 <ul>
-<li><p><strong>AI Role:</strong> Error debugging and proofreading (<a
-href="https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9">Interpreting
-W3C feedback</a>);</p></li>
-<li><p><strong>Authorship:</strong> Design choices, adaptations, and
-final code owned and verified by me.</p></li>
+<li><p><strong>AI Role:</strong> Error debugging and proofreading (<a href="https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9">Interpreting W3C feedback</a>);</p></li>
+<li><p><strong>Authorship:</strong> Design choices, adaptations, and final code owned and verified by me.</p></li>
 </ul>
 </section>
 <section class="slide level2">
 
-<h2 align="center">Thank you for your attention!</h2>
+<h2>
+Thank you for your attention!
+</h2>
 
-</section></section>
+</section>
     </div>
-  </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
 
-  <script src="https://unpkg.com/reveal.js@^6/dist/reveal.js"></script>
+</div>
+</div></div>
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="pitch-deck_files/libs/revealjs/dist/reveal.js"></script>
   <!-- reveal.js plugins -->
-  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/notes.js"></script>
-  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/search.js"></script>
-  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/zoom.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="pitch-deck_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="pitch-deck_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
 
       // Full list of configuration options available at:
       // https://revealjs.com/config/
       Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
+'smaller': false,
+ 
         // Display controls in the bottom right corner
-        controls: true,
+        controls: false,
 
         // Help the user learn the controls by providing hints, for example by
         // bouncing the down arrow when they first encounter a vertical slide
-        controlsTutorial: true,
+        controlsTutorial: false,
 
         // Determines where controls appear, "edges" or "bottom-right"
-        controlsLayout: 'bottom-right',
+        controlsLayout: 'edges',
 
         // Visibility rule for backwards navigation arrows; "faded", "hidden"
         // or "visible"
@@ -358,7 +377,7 @@ final code owned and verified by me.</p></li>
         respondToHashChanges: true,
 
         // Push each slide change to the browser history
-        history: false,
+        history: true,
 
         // Enable keyboard shortcuts for navigation
         keyboard: true,
@@ -371,7 +390,7 @@ final code owned and verified by me.</p></li>
         disableLayout: false,
 
         // Vertical centering of slides
-        center: true,
+        center: false,
 
         // Enables touch navigation on devices with touch input
         touch: true,
@@ -383,7 +402,7 @@ final code owned and verified by me.</p></li>
         rtl: false,
 
         // see https://revealjs.com/vertical-slides/#navigation-mode
-        navigationMode: 'default',
+        navigationMode: 'linear',
 
         // Randomizes the order of slides each time the presentation loads
         shuffle: false,
@@ -393,7 +412,7 @@ final code owned and verified by me.</p></li>
 
         // Flags whether to include the current fragment in the URL,
         // so that reloading brings you to the same fragment position
-        fragmentInURL: true,
+        fragmentInURL: false,
 
         // Flags if the presentation is running in an embedded mode,
         // i.e. contained within a limited portion of the screen
@@ -454,7 +473,7 @@ final code owned and verified by me.</p></li>
 
         // Transition style for full page slide backgrounds
         // (none/fade/slide/convex/concave/zoom)
-        backgroundTransition: 'fade',
+        backgroundTransition: 'none',
 
         // Number of slides away from the current that are visible
         viewDistance: 3,
@@ -467,17 +486,271 @@ final code owned and verified by me.</p></li>
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1280,
+        width: 1050,
 
-        height: 720,
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
 
         // reveal.js plugins
-        plugins: [
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
         ]
       });
     </script>
-    </body>
-</html>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
