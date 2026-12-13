@@ -159,7 +159,6 @@ body {
 
 .image-whoweare {
   display: block;
-  align-items: left;
   width: 85%;
 }
 
@@ -206,7 +205,7 @@ body {
   font-weight: 500;
 }
 
-#theseasons h3 {
+#theseasons h2 {
   font-family: "SeasonSans", sans-serif;
   font-size: clamp(0.9rem, 2vw, 2rem);
 }
@@ -227,7 +226,7 @@ body {
   font-weight: 500;
 }
 
-#thecities h3 {
+#thecities h2 {
   font-family: "SeasonSans", sans-serif;
   font-size: clamp(0.9rem, 2vw, 2rem);
 }
@@ -311,7 +310,7 @@ footer {
 }
 
 .footer-bottom {
-  padding-top: 40px;
+  padding-bottom: 40px;
 }
 
 /* Footer content */
@@ -336,7 +335,8 @@ footer a {
   text-decoration: none;
 }
 
-footer h5 {
+footer h2 {
+  font-size: clamp(1.25rem, 1.5vw, 1.5rem);
   font-weight: 600;
 }
 
@@ -344,3 +344,4 @@ footer ul {
   list-style: none;
   padding: 0;
 }
+
