@@ -15,8 +15,6 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 - **Goal:** Showing IEPA philosophy and artworks, the website invites visitors to support the project by becoming a member of this community.
 - Inspired by Daniela Protopapa, a painter based in Milan.
 
----
-
 <div align="center">
   <img src="pitch-deck/images/group-enpleinair.jpg" alt="Artists painting en plein air" width="55%">
 </div>
@@ -31,8 +29,6 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 <div align="center">
   <img src="pitch-deck/images/color-palette.jpeg" alt="IEPA color palette" width="14%">
 </div>
-
----
 
 - **Fonts:** **The Seasons** (logo, titles, nav-items, buttons and labels), **Season Sans** for everything else. 
 
@@ -56,8 +52,6 @@ The layout is fully responsive without writing custom media queries.
 - **Bootstrap's Flexbox-based grid:** (`container`,`row`,`col-*`) to adapt to different screen sizes;
 - Used **Bootstrap 5 Flexbox utilities** (`d-flex`, `align-items-center`,`justify-content-center`,`justify-content-between`) to align and distribute elements.
 
----
-
 | Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 768px`) |
 | :---: | :---: |
 | <img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/mobile-view.jpg" alt="Mobile layout view" width="60%" /> |
@@ -69,27 +63,18 @@ The layout is fully responsive without writing custom media queries.
 
 - **Light / Dark Theme Toggle:** A navbar button allowing users to switch between light and dark themes. The selected preference is stored in a cookie for 365 days and persists across visits.
 
----
-
 <div align="center">
   <img src="pitch-deck/images/js-lightanddark.png" alt="JavaScript light-dark theme" width="30%">
 </div>
 
----
-
 - **Interactive Homepage Video:** The homepage background image is replaced by a looping video when users hover over the section with a mouse or tap it on mobile devices.
-
----
 
 <div align="center">
   <img src="pitch-deck/images/js-homepagevideo.png" alt="JavaScript homepage video" width="55%">
 </div>
 
----
 
 - **Dynamic Membership Form:** Reacts to the user's membership selection (Newsletter or Participant Membership), enabling or disabling the relevant form fields accordingly.
-
----
 
 <div align="center">
   <img src="pitch-deck/images/js-form.png" alt="JavaScript form" width="55%">
@@ -101,8 +86,6 @@ The layout is fully responsive without writing custom media queries.
 
 - **Bootstrap Interactive Components:** Used Bootstrap's built-in JS components to implement interactive and call-to-action features such as:
   - Membership confirmation modal (`data-bs-toggle="modal"`), image carousels (`carousel slide`,`data-bs-slide`) and the responsive collapsible navigation bar (`data-bs-toggle="collapse"`).
-
----
 
 - **Internal Navigation Links**: Used anchor links to navigate to the sub-sections of the _Discover_ section (_The Seasons_, _The Cities_)
 
@@ -126,8 +109,6 @@ The layout is fully responsive without writing custom media queries.
   <img src="pitch-deck/images/repository-structure.png" alt="Repository structure" width="27%">
 </div>
   
----  
-
 - **Early Bug Detection:** Identifying layout and styling issues early reduces debugging time and avoids major fixes later;
 - **User-friendly Navigation:** A clear and intuitive navigation structure improves users' browsing experience.
 

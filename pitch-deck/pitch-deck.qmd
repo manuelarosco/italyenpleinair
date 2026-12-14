@@ -17,7 +17,7 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 - Inspired by Daniela Protopapa, a painter based in Milan.
 
 <div align="center">
-  <img src="images/group-enpleinair.jpg" alt="Artists painting en plein air" width="35%">
+  <img src="images/group-enpleinair.jpg" alt="Artists painting en plein air" width="30%">
 </div>
 
 ---
@@ -29,7 +29,7 @@ A website for **IEPA**, an imaginary community of artists united by their passio
 - **Secondary shades:** Deep, muted teal (`#296a74`) and warm gray (`#a6a4a4`).
   
 <div align="center">
-  <img src="images/color-palette.jpeg" alt="IEPA color palette" width="21%">
+  <img src="images/color-palette.jpeg" alt="IEPA color palette" width="18%">
 </div>
 
 - **Fonts:** **The Seasons** (logo, titles, nav-items, buttons and labels), **Season Sans** for everything else. 
@@ -56,7 +56,7 @@ The layout is fully responsive without writing custom media queries.
 
 ---
 
-| Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 768px`) |
+| Desktop Layout | Mobile Layout |
 | :---: | :---: |
 | <img src="images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="images/mobile-view.jpg" alt="Mobile layout view" width="60%" /> |
 
@@ -141,7 +141,7 @@ The layout is fully responsive without writing custom media queries.
 
 ## AI Fair Use & Active Learning
 
-- **AI Role:** Error debugging and proofreading ([Interpreting W3C feedback](https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9));
+- **AI Role:** Error debugging and proofreading ([Interpreting W3C feedback](https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9), [Fixing issue with carousel](https://chatgpt.com/share/6b1feb5f-ec78-83ed-92ae-11c854d990c8));
 
 - **Authorship:** Design choices, adaptations, and final code owned and verified by me.
 
