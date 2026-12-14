@@ -210,15 +210,6 @@ body {
   font-size: clamp(0.9rem, 2vw, 2rem);
 }
 
-#theseasons span {
-  font-family: "SeasonSans", sans-serif;
-  font-size: clamp(0.9rem, 1.25vw, 1.25rem);
-}
-
-#theseasons a {
-  text-decoration: underline;
-}
-
 /* The Cities */
 
 #thecities h1 {
@@ -233,11 +224,11 @@ body {
 
 #thecities span {
   font-family: "SeasonSans", sans-serif;
-  font-size: clamp(0.9rem, 1.25vw, 1.25rem);
+  font-size: clamp(0.7rem, 1vw, 1rem);
 }
 
 #thecities a {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 /* Connect with Us */
