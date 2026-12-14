@@ -200,6 +200,11 @@ body {
 }
 
 /* The Seasons */
+
+#theseasons {
+  padding-top: 100px;
+}
+
 #theseasons h1 {
   font-size: clamp(2rem, 5vw, 5rem);
   font-weight: 500;
@@ -210,7 +215,20 @@ body {
   font-size: clamp(0.9rem, 2vw, 2rem);
 }
 
+#theseasons span {
+  font-family: "SeasonSans", sans-serif;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+}
+
+#theseasons a {
+  text-decoration: none;
+}
+
 /* The Cities */
+
+#thecities {
+  padding-top: 90px;
+}
 
 #thecities h1 {
   font-size: clamp(2rem, 5vw, 5rem);
@@ -224,7 +242,7 @@ body {
 
 #thecities span {
   font-family: "SeasonSans", sans-serif;
-  font-size: clamp(0.7rem, 1vw, 1rem);
+  font-size: clamp(0.9rem, 1vw, 1rem);
 }
 
 #thecities a {
