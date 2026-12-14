@@ -202,7 +202,7 @@ body {
 /* The Seasons */
 
 #theseasons {
-  padding-top: 100px;
+  padding-top: 130px;
 }
 
 #theseasons h1 {
@@ -227,7 +227,7 @@ body {
 /* The Cities */
 
 #thecities {
-  padding-top: 90px;
+  padding-top: 130px;
 }
 
 #thecities h1 {
@@ -247,6 +247,11 @@ body {
 
 #thecities a {
   text-decoration: none;
+}
+
+#thecities p {
+  font-family: "SeasonSans", sans-serif;
+  font-size: clamp(1rem, 1.25vw, 1.25rem);
 }
 
 /* Connect with Us */
@@ -353,4 +358,3 @@ footer ul {
   list-style: none;
   padding: 0;
 }
-

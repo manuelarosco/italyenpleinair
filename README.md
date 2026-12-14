@@ -50,7 +50,7 @@ _<p align="center"> Homepage · Who We Are · Discover: The Seasons, The Cities 
 The layout is fully responsive without writing custom media queries.
 
 - **Bootstrap's Flexbox-based grid:** (`container`,`row`,`col-*`) to adapt to different screen sizes;
-- Used **Bootstrap 5 Flexbox utilities** (`d-flex`, `align-items-center`,`justify-content-center`,`justify-content-between`) to align and distribute elements.
+- Used **Bootstrap 5 Flexbox utilities** (`d-flex`, `order-*`, `align-items-center`,`justify-content-center`,`justify-content-between`) to align and distribute elements.
 
 | Desktop Layout | Mobile Layout |
 | :---: | :---: |
