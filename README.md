@@ -128,7 +128,7 @@ The layout is fully responsive without writing custom media queries.
 
 ## AI Fair Use & Active Learning
 
-- **AI Role:** Error debugging and proofreading ([Interpreting W3C feedback](https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9)[Fixing issue with carousel](https://chatgpt.com/share/6b1feb5f-ec78-83ed-92ae-11c854d990c8));
+- **AI Role:** Error debugging and proofreading ([Interpreting W3C feedback](https://chatgpt.com/share/6b1ec536-d688-83eb-b5fe-001c554a34f9), [Fixing issue with carousel](https://chatgpt.com/share/6b1feb5f-ec78-83ed-92ae-11c854d990c8));
 
 - **Authorship:** Design choices, adaptations, and final code owned and verified by me.
 
