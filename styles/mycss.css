@@ -25,7 +25,6 @@
 body {
   background-color: rgb(255, 255, 255);
   font-family: "TheSeasons", sans-serif;
-  max-width: 100%;
   overflow-x: hidden;
 }
 
@@ -92,7 +91,6 @@ body {
 
 #home {
   position: relative;
-  min-height: 100vh;
   overflow: hidden;
   background-image: url("../images/main-sections/palette.JPG");
   background-position: center;
@@ -275,7 +273,6 @@ body {
 }
 
 .form-control,
-.text,
 .form-select {
   font-family: "SeasonSans", sans-serif;
 }
@@ -338,10 +335,6 @@ footer {
 footer li,
 footer p {
   font-family: "SeasonSans", sans-serif;
-}
-
-footer p {
-  white-space: nowrap;
 }
 
 footer a {
